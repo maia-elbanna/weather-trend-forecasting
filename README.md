@@ -21,7 +21,7 @@ By making industry-leading tools and education available to individuals from all
 2. **EDA:** temperature and precipitation trends, distributions and correlations.
 3. **Anomaly detection:** z-score by location and month, and Isolation Forest.
 4. **Forecasting:** Ridge regression, random forest, gradient boosting and an average of the three, compared with two simple baselines. The last 60 days were held out for testing.
-5. **Further analysis:** feature importance (three methods), air quality, maps, and region and country comparisons.
+5. **Further analysis:** feature importance (three methods), air quality, maps, and continent and country comparisons.
 
 ## Forecasting results
 
